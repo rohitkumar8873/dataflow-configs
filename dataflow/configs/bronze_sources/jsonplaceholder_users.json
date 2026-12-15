@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-15 13:46:10.307523+00:00",
+  "enabled": true,
+  "file_format": "csv",
+  "landing_path": "/Volumes/rohit_demo/landing/raw_files/jsonplaceholder_users/",
+  "reader_options": {
+    "cloudFiles.inferColumnTypes": "true",
+    "header": "true"
+  },
+  "source_name": "jsonplaceholder_users",
+  "target_table": "rohit_demo.bronze.jsonplaceholder_users",
+  "updated_at": "2026-12-15 13:46:10.307523+00:00"
+}
