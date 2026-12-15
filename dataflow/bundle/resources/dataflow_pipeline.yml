@@ -1,0 +1,16 @@
+resources:
+  pipelines:
+    dataflow_pipeline:
+      name: "dataflow_bronze_rohit_demo"
+      catalog: "rohit_demo"
+      schema: "bronze"
+      serverless: true
+      continuous: false
+      channel: "CURRENT"
+      configuration:
+        dataflow.bronze_config_table: "rohit_demo.metadata.bronze_sources"
+        dataflow.silver_config_table: "rohit_demo.metadata.silver_configs"
+        dataflow.gold_config_table: "rohit_demo.metadata.gold_configs"
+      libraries:
+        - file:
+            path: "../src/bronze_pipeline.py"
