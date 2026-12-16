@@ -1,0 +1,46 @@
+{
+  "charts": [
+    {
+      "agg": "sum",
+      "dimension": "category",
+      "limit": 20,
+      "metric": "total_revenue",
+      "sort": "dimension",
+      "table": "sales_orders_test_by_category_city",
+      "title": "total_revenue vs category",
+      "type": "line"
+    },
+    {
+      "agg": "sum",
+      "dimension": "industry",
+      "limit": 20,
+      "metric": "avg_employee_count",
+      "sort": "dimension",
+      "table": "company_data_by_industry_city",
+      "title": "Industry vs average employee count",
+      "type": "bar"
+    },
+    {
+      "agg": "sum",
+      "dimension": "city",
+      "limit": 20,
+      "metric": "total_revenue",
+      "sort": "dimension",
+      "table": "company_data_by_industry_city",
+      "title": "total revenue vs city",
+      "type": "pie"
+    },
+    {
+      "agg": "sum",
+      "dimension": null,
+      "limit": 20,
+      "metric": "total_revenue",
+      "sort": "dimension",
+      "table": "company_data_by_industry_city",
+      "title": "Total Revenue",
+      "type": "kpi"
+    }
+  ],
+  "dashboard_name": "sales_order_test",
+  "updated_at": "2026-12-16 04:49:38.308127+00:00"
+}

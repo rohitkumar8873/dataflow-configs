@@ -1,0 +1,35 @@
+{
+  "config": {
+    "base": "sales_orders_test",
+    "custom_sql": null,
+    "filter": null,
+    "group_by": [
+      "category",
+      "city"
+    ],
+    "join": null,
+    "measures": [
+      {
+        "column": "unit_price_inr",
+        "func": "sum",
+        "name": "total_revenue"
+      },
+      {
+        "column": "quantity",
+        "func": "sum",
+        "name": "total_quantity"
+      },
+      {
+        "column": "order_id",
+        "func": "count",
+        "name": "order_count"
+      }
+    ],
+    "sql": "SELECT b.`category` AS `category`, b.`city` AS `city`, sum(b.`unit_price_inr`) AS `total_revenue`, sum(b.`quantity`) AS `total_quantity`, count(b.`order_id`) AS `order_count` FROM `rohit_demo`.`silver`.`sales_orders_test` AS b GROUP BY b.`category`, b.`city`"
+  },
+  "created_at": "2026-12-16 04:41:38.073611+00:00",
+  "enabled": true,
+  "gold_name": "sales_orders_test_by_category_city",
+  "target_table": "rohit_demo.gold.sales_orders_test_by_category_city",
+  "updated_at": "2026-12-16 04:41:38.073611+00:00"
+}

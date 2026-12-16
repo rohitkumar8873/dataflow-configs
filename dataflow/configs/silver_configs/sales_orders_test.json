@@ -1,0 +1,164 @@
+{
+  "bronze_table": "rohit_demo.bronze.sales_orders_test",
+  "config": {
+    "columns": [
+      {
+        "case": "lower",
+        "cast": null,
+        "date_formats": [],
+        "drop": false,
+        "fill_null": null,
+        "name": "category",
+        "rename_to": null,
+        "trim": true,
+        "value_map": {}
+      },
+      {
+        "case": "lower",
+        "cast": null,
+        "date_formats": [],
+        "drop": false,
+        "fill_null": null,
+        "name": "city",
+        "rename_to": null,
+        "trim": true,
+        "value_map": {}
+      },
+      {
+        "case": null,
+        "cast": null,
+        "date_formats": [],
+        "drop": false,
+        "fill_null": null,
+        "name": "customer_name",
+        "rename_to": null,
+        "trim": true,
+        "value_map": {}
+      },
+      {
+        "case": null,
+        "cast": "date",
+        "date_formats": [],
+        "drop": false,
+        "fill_null": null,
+        "name": "order_date",
+        "rename_to": null,
+        "trim": false,
+        "value_map": {}
+      },
+      {
+        "case": null,
+        "cast": null,
+        "date_formats": [],
+        "drop": false,
+        "fill_null": null,
+        "name": "order_id",
+        "rename_to": null,
+        "trim": true,
+        "value_map": {}
+      },
+      {
+        "case": "lower",
+        "cast": null,
+        "date_formats": [],
+        "drop": false,
+        "fill_null": "unknown",
+        "name": "payment_mode",
+        "rename_to": null,
+        "trim": true,
+        "value_map": {}
+      },
+      {
+        "case": "lower",
+        "cast": null,
+        "date_formats": [],
+        "drop": false,
+        "fill_null": null,
+        "name": "product",
+        "rename_to": null,
+        "trim": true,
+        "value_map": {}
+      },
+      {
+        "case": null,
+        "cast": "int",
+        "date_formats": [],
+        "drop": false,
+        "fill_null": null,
+        "name": "quantity",
+        "rename_to": null,
+        "trim": false,
+        "value_map": {}
+      },
+      {
+        "case": "lower",
+        "cast": null,
+        "date_formats": [],
+        "drop": false,
+        "fill_null": null,
+        "name": "status",
+        "rename_to": null,
+        "trim": true,
+        "value_map": {}
+      },
+      {
+        "case": null,
+        "cast": "decimal(18,2)",
+        "date_formats": [],
+        "drop": false,
+        "fill_null": null,
+        "name": "unit_price_inr",
+        "rename_to": null,
+        "trim": false,
+        "value_map": {}
+      }
+    ],
+    "custom_sql": null,
+    "custom_sql_template": null,
+    "derived_columns": [],
+    "derived_exprs": [],
+    "expectations": [
+      {
+        "action": "drop",
+        "condition": "order_id IS NOT NULL AND order_id != ''",
+        "name": "valid_order_id"
+      },
+      {
+        "action": "drop",
+        "condition": "order_date IS NOT NULL",
+        "name": "valid_order_date"
+      },
+      {
+        "action": "warn",
+        "condition": "quantity > 0",
+        "name": "valid_quantity"
+      }
+    ],
+    "primary_keys": [
+      "order_id"
+    ],
+    "row_filter": null,
+    "select_exprs": [
+      "lower(trim(`category`)) AS `category`",
+      "lower(trim(`city`)) AS `city`",
+      "trim(`customer_name`) AS `customer_name`",
+      "try_cast(`order_date` AS date) AS `order_date`",
+      "trim(`order_id`) AS `order_id`",
+      "coalesce(lower(trim(`payment_mode`)), try_cast('unknown' AS STRING)) AS `payment_mode`",
+      "lower(trim(`product`)) AS `product`",
+      "try_cast(`quantity` AS int) AS `quantity`",
+      "lower(trim(`status`)) AS `status`",
+      "try_cast(`unit_price_inr` AS decimal(18,2)) AS `unit_price_inr`",
+      "`_rescued_data`",
+      "`_source_file`",
+      "`_file_modified_at`",
+      "`_ingested_at`"
+    ]
+  },
+  "created_at": "2026-12-16 04:38:06.701186+00:00",
+  "enabled": true,
+  "quarantine_table": "rohit_demo.silver.sales_orders_test_quarantine",
+  "source_name": "sales_orders_test",
+  "target_table": "rohit_demo.silver.sales_orders_test",
+  "updated_at": "2026-12-16 04:38:06.701186+00:00"
+}

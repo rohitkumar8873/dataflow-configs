@@ -1,7 +1,7 @@
 resources:
   jobs:
     dataflow_refresh:
-      name: "dataflow_bronze_rohit_demo refresh"
+      name: "dataflow_medallion_rohit_demo refresh"
       tasks:
         - task_key: "refresh_pipeline"
           pipeline_task:

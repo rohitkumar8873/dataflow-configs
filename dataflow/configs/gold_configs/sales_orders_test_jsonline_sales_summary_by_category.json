@@ -1,0 +1,29 @@
+{
+  "config": {
+    "base": "sales_orders_test_jsonline",
+    "custom_sql": null,
+    "filter": null,
+    "group_by": [
+      "category"
+    ],
+    "join": null,
+    "measures": [
+      {
+        "column": "unit_price_inr",
+        "func": "avg",
+        "name": "avg_unit_price"
+      },
+      {
+        "column": "quantity",
+        "func": "sum",
+        "name": "total_quantity"
+      }
+    ],
+    "sql": "SELECT b.`category` AS `category`, avg(b.`unit_price_inr`) AS `avg_unit_price`, sum(b.`quantity`) AS `total_quantity` FROM `rohit_demo`.`silver`.`sales_orders_test_jsonline` AS b GROUP BY b.`category`"
+  },
+  "created_at": "2026-12-16 05:01:04.153351+00:00",
+  "enabled": true,
+  "gold_name": "sales_orders_test_jsonline_sales_summary_by_category",
+  "target_table": "rohit_demo.gold.sales_orders_test_jsonline_sales_summary_by_category",
+  "updated_at": "2026-12-16 05:01:04.153351+00:00"
+}
