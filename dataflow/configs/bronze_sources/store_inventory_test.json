@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-16 10:16:40.743627+00:00",
+  "enabled": true,
+  "file_format": "csv",
+  "landing_path": "/Volumes/rohit_demo/landing/raw_files/store_inventory_test/",
+  "reader_options": {
+    "cloudFiles.inferColumnTypes": "true",
+    "header": "true"
+  },
+  "source_name": "store_inventory_test",
+  "target_table": "rohit_demo.bronze.store_inventory_test",
+  "updated_at": "2026-12-16 10:16:40.743627+00:00"
+}

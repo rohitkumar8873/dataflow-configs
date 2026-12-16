@@ -1,6 +1,6 @@
 {
   "created_at": "2026-12-15 11:15:32.287414+00:00",
-  "enabled": true,
+  "enabled": false,
   "file_format": "csv",
   "landing_path": "/Volumes/rohit_demo/landing/raw_files/company_data/",
   "reader_options": {
@@ -9,5 +9,5 @@
   },
   "source_name": "company_data",
   "target_table": "rohit_demo.bronze.company_data",
-  "updated_at": "2026-12-15 13:51:32.956250+00:00"
+  "updated_at": "2026-12-16 10:17:06.719896+00:00"
 }

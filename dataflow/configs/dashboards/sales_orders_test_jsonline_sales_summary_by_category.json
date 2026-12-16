@@ -1,0 +1,26 @@
+{
+  "charts": [
+    {
+      "agg": "avg",
+      "dimension": "category",
+      "limit": 10,
+      "metric": "avg_unit_price",
+      "sort": "value_desc",
+      "table": "sales_orders_test_jsonline_sales_summary_by_category",
+      "title": "Average Unit Price by Category",
+      "type": "bar"
+    },
+    {
+      "agg": "sum",
+      "dimension": "category",
+      "limit": 10,
+      "metric": "total_quantity",
+      "sort": "value_desc",
+      "table": "sales_orders_test_jsonline_sales_summary_by_category",
+      "title": "Total Quantity Sold by Category",
+      "type": "bar"
+    }
+  ],
+  "dashboard_name": "sales_orders_test_jsonline_sales_summary_by_category",
+  "updated_at": "2026-12-16 05:02:11.193139+00:00"
+}
